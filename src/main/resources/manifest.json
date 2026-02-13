@@ -1,0 +1,17 @@
+{
+  "Group": "${group}",
+  "Name": "${name}",
+  "Version": "${version}",
+  "Description": "FloatingText - per-player styled world text",
+  "Authors": [
+    {
+      "Name": ""
+    }
+  ],
+  "Website": "",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "Main": "dev.proxying.floatingtext.FloatingTextPlugin"
+}

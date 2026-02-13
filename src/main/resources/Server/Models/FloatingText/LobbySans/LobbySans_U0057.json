@@ -1,0 +1,10 @@
+{
+  "Model": "Items/FloatingText/LobbySans/U0057.blockymodel",
+  "Texture": "Items/FloatingText/LobbySans/atlas_0.png",
+  "HitBox": {
+    "Max": {"X": 0.02, "Y": 0.05, "Z": 0.02},
+    "Min": {"X": 0, "Y": 0, "Z": 0}
+  },
+  "MinScale": 0.25,
+  "MaxScale": 3
+}

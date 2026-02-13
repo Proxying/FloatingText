@@ -1,0 +1,41 @@
+# Compiled class files
+*.class
+
+# Maven build output
+target/
+
+# Gradle build output
+build/
+.gradle/
+bin/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# IDE setup documentation files
+*IDE*.md
+CURSOR*.md
+FIX*.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Hytale Server JAR (large file - should be copied locally)
+src/main/resources/HytaleServer.jar

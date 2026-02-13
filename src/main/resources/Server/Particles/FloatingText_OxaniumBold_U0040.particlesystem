@@ -1,0 +1,22 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "FloatingText_OxaniumBold_U0040",
+      "PositionOffset": {"X": 0, "Y": 0, "Z": 0},
+      "RotationOffset": {"Yaw": 0, "Pitch": 0, "Roll": 0},
+      "FixedRotation": false,
+      "SpawnRate": {"Min": 1.0, "Max": 1.0},
+      "LifeSpan": {"Min": 30.0, "Max": 30.0},
+      "StartDelay": 0,
+      "WaveDelay": {"Min": 0.0, "Max": 0.0},
+      "TotalSpawners": 1,
+      "MaxConcurrent": 1,
+      "InitialVelocity": {"Yaw": {"Min": 0.0, "Max": 0.0}, "Pitch": {"Min": 0.0, "Max": 0.0}, "Speed": {"Min": 0.0, "Max": 0.0}},
+      "EmitOffset": {"X": {"Min": 0.0, "Max": 0.0}, "Y": {"Min": 0.0, "Max": 0.0}, "Z": {"Min": 0.0, "Max": 0.0}}
+    }
+  ],
+  "LifeSpan": 30.0,
+  "CullDistance": 128.0,
+  "BoundingRadius": 1.0,
+  "IsImportant": false
+}

@@ -1,0 +1,52 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleRotateWithSpawner": true,
+  "MaxConcurrentParticles": 1,
+  "ParticleLifeSpan": {
+    "Min": 30,
+    "Max": 30
+  },
+  "SpawnRate": {
+    "Min": 1.0,
+    "Max": 1.0
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/FloatingText/OxaniumBold/atlas_0.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 43,
+          "Max": 43
+        },
+        "Scale": {
+          "X": {"Min": 1.0, "Max": 1.0},
+          "Y": {"Min": 1.0, "Max": 1.0}
+        },
+        "Opacity": 1,
+        "Color": "#ffffff"
+      }
+    },
+    "InitialAnimationFrame": {
+      "FrameIndex": {
+        "Min": 43,
+        "Max": 43
+      },
+      "Scale": {
+        "X": {"Min": 1.0, "Max": 1.0},
+        "Y": {"Min": 1.0, "Max": 1.0}
+      },
+      "Opacity": 1,
+      "Color": "#ffffff"
+    },
+    "FrameSize": {
+      "Width": 132,
+      "Height": 132
+    }
+  },
+  "SpawnBurst": true,
+  "Shape": "Sphere"
+}
